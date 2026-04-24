@@ -1,0 +1,31 @@
+@StudentManagementSystem.Api_HostAddress = https://localhost:7058
+@token = replace-with-jwt-token
+
+POST {{StudentManagementSystem.Api_HostAddress}}/api/auth/register-admin
+Content-Type: application/json
+
+{
+  "displayName": "System Administrator",
+  "userName": "admin",
+  "email": "admin@example.com",
+  "password": "Admin@123",
+  "confirmPassword": "Admin@123"
+}
+
+###
+
+POST {{StudentManagementSystem.Api_HostAddress}}/api/auth/login
+Content-Type: application/json
+
+{
+  "username": "admin",
+  "password": "Admin@123"
+}
+
+###
+
+GET {{StudentManagementSystem.Api_HostAddress}}/api/students?pageNumber=1&pageSize=10
+Authorization: Bearer {{token}}
+Accept: application/json
+
+###

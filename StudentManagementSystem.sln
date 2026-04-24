@@ -1,0 +1,57 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{64BEC7B0-355C-4F7A-A56D-20DB3AE2EEAD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StudentManagementSystem.Api", "src\StudentManagementSystem.Api\StudentManagementSystem.Api.csproj", "{BF845C52-D06E-4BA3-9D2B-ECC90AEFE8A3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StudentManagementSystem.Application", "src\StudentManagementSystem.Application\StudentManagementSystem.Application.csproj", "{CDA19D46-0D39-4F41-A345-C81A7B0AADAC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StudentManagementSystem.Domain", "src\StudentManagementSystem.Domain\StudentManagementSystem.Domain.csproj", "{400CF675-5F44-4F83-B1EF-59045395F9DD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StudentManagementSystem.Infrastructure", "src\StudentManagementSystem.Infrastructure\StudentManagementSystem.Infrastructure.csproj", "{1CC31A81-DC25-49AC-BE9B-5B5E7E021F99}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{04BDFFE9-3127-491A-9BC7-6B20E492A5F9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StudentManagementSystem.Tests", "tests\StudentManagementSystem.Tests\StudentManagementSystem.Tests.csproj", "{57CEE9AD-752B-4DFC-8623-AF5740A17EED}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BF845C52-D06E-4BA3-9D2B-ECC90AEFE8A3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BF845C52-D06E-4BA3-9D2B-ECC90AEFE8A3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BF845C52-D06E-4BA3-9D2B-ECC90AEFE8A3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BF845C52-D06E-4BA3-9D2B-ECC90AEFE8A3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CDA19D46-0D39-4F41-A345-C81A7B0AADAC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CDA19D46-0D39-4F41-A345-C81A7B0AADAC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CDA19D46-0D39-4F41-A345-C81A7B0AADAC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CDA19D46-0D39-4F41-A345-C81A7B0AADAC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{400CF675-5F44-4F83-B1EF-59045395F9DD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{400CF675-5F44-4F83-B1EF-59045395F9DD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{400CF675-5F44-4F83-B1EF-59045395F9DD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{400CF675-5F44-4F83-B1EF-59045395F9DD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1CC31A81-DC25-49AC-BE9B-5B5E7E021F99}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1CC31A81-DC25-49AC-BE9B-5B5E7E021F99}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1CC31A81-DC25-49AC-BE9B-5B5E7E021F99}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1CC31A81-DC25-49AC-BE9B-5B5E7E021F99}.Release|Any CPU.Build.0 = Release|Any CPU
+		{57CEE9AD-752B-4DFC-8623-AF5740A17EED}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{57CEE9AD-752B-4DFC-8623-AF5740A17EED}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{57CEE9AD-752B-4DFC-8623-AF5740A17EED}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{57CEE9AD-752B-4DFC-8623-AF5740A17EED}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{BF845C52-D06E-4BA3-9D2B-ECC90AEFE8A3} = {64BEC7B0-355C-4F7A-A56D-20DB3AE2EEAD}
+		{CDA19D46-0D39-4F41-A345-C81A7B0AADAC} = {64BEC7B0-355C-4F7A-A56D-20DB3AE2EEAD}
+		{400CF675-5F44-4F83-B1EF-59045395F9DD} = {64BEC7B0-355C-4F7A-A56D-20DB3AE2EEAD}
+		{1CC31A81-DC25-49AC-BE9B-5B5E7E021F99} = {64BEC7B0-355C-4F7A-A56D-20DB3AE2EEAD}
+		{57CEE9AD-752B-4DFC-8623-AF5740A17EED} = {04BDFFE9-3127-491A-9BC7-6B20E492A5F9}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,21 @@
+# Visual Studio
+.vs/
+
+# Build output
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
+
+# dotnet
+*.nupkg
+*.snupkg
+
+# Logs
+*.log
+
+# OS
+Thumbs.db
+.DS_Store
